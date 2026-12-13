@@ -1,6 +1,6 @@
 # Hotstar Viewer Engagement: Exploratory Data Analysis
 
-Original WsCube Tech coursework by Yojak Choubisa, using a January–June 2024 course sample. This is an independent portfolio case study, not an official Hotstar analysis or an affiliation with Hotstar.
+Original WsCube Tech coursework by Yojak Choubisa, using a fictional January–June 2024 course sample. This is an independent portfolio case study, not an official Hotstar analysis or an affiliation with Hotstar.
 
 **Question:** After cleaning messy session logs, what patterns in viewing completion are worth investigating?
 
@@ -16,11 +16,11 @@ The notebook covers missing values, duplicates, outliers, timestamps, derived fe
 
 ## Run locally
 
-This public copy does **not** contain the original CSV or saved notebook outputs. The findings above are reported from the coursework outputs, not from a fresh run. If you already have authorized access to the course dataset, place `hotstar_viewer_engagement.csv` (or `hotstar_viewer_engagement_in_.csv`) next to the notebook, install the dependencies, and open it in Jupyter.
+The included [CSV](hotstar_viewer_engagement.csv) is the original fictional coursework dataset (800 session rows). It contains no real Hotstar viewer records. The file was renamed for the notebook; its contents are unchanged. The notebook's saved outputs remain cleared. A fresh run reproduced the row counts and device averages above.
 
 ```bash
 python -m pip install -r requirements.txt jupyterlab
 jupyter lab hotstar_engagement_eda.ipynb
 ```
 
-Do not commit the course CSV or a rerun notebook with raw session outputs.
+Run all cells from top to bottom. Keep any other datasets or local exports out of version control.

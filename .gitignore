@@ -1,4 +1,5 @@
 *.csv
+!/hotstar_viewer_engagement.csv
 *.parquet
 *.xlsx
 .env
